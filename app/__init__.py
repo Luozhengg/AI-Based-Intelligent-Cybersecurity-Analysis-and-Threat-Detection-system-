@@ -1,0 +1,1 @@
+"""Cybersecurity log analysis application."""

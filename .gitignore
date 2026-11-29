@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/tmp/
+/reports/
+/CyberThreatDetection_Project1.zip
+data/*.db
+data/*.joblib
+data/*.csv
+data/*.log
+!data/.gitkeep
+!data/demo_security_logs.csv
